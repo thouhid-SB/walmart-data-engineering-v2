@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Generated data
+ingestion/data/incremental/*
+ingestion/data/rejected/*
+ingestion/data/initial/*.csv
+
+# Runtime state
+ingestion/manifests/*
+
+# OS
+.DS_Store
+Thumbs.db
